@@ -5,3 +5,11 @@ All of the contents of the <i>JRGEN By Example Guide</i> can be found here.
 - Wrappers
 - Primitives
 - Enumeration Types
+- User Defined Types
+- Arrays
+- Collections
+- Maps
+- User Defined Data
+- Immutable Types
+- The ObjectMapper and AbstractTypes
+- Comprehensive Example - Vending Machine
