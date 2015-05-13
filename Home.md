@@ -1,7 +1,7 @@
 ##Welcome to the JRGEN wiki!
 All of the contents of the <i>JRGEN By Example Guide</i> can be found here in HTML format.
 ###Links
-- Introduction
+- [Introduction](https://github.com/itsajskid/jrgen/wiki/Introduction)
 - Wrappers
 - Primitives
 - Enumeration Types
