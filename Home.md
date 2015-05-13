@@ -3,7 +3,7 @@ All of the contents of the <i>JRGEN By Example Guide</i> can be found here in HT
 ###Links
 - [Introduction](https://github.com/itsajskid/jrgen/wiki/Introduction)
 - [Wrappers](https://github.com/itsajskid/jrgen/wiki/Wrappers)
-- Primitives
+- [Primitives](https://github.com/itsajskid/jrgen/wiki/Primitives)
 - Enumeration Types
 - User Defined Types
 - Arrays
