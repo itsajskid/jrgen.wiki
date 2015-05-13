@@ -2,7 +2,7 @@
 All of the contents of the <i>JRGEN By Example Guide</i> can be found here in HTML format.
 ###Links
 - [Introduction](https://github.com/itsajskid/jrgen/wiki/Introduction)
-- Wrappers
+- [Wrappers](https://github.com/itsajskid/jrgen/wiki/Wrappers)
 - Primitives
 - Enumeration Types
 - User Defined Types
