@@ -4,7 +4,7 @@ All of the contents of the <i>JRGEN By Example Guide</i> can be found here in HT
 - [Introduction](https://github.com/itsajskid/jrgen/wiki/Introduction)
 - [Wrappers](https://github.com/itsajskid/jrgen/wiki/Wrappers)
 - [Primitives](https://github.com/itsajskid/jrgen/wiki/Primitives)
-- [Enumeration Types](https://github.com/itsajskid/jrgen/wiki/Enumeration%20Types)
+- [Enumeration Types](https://github.com/itsajskid/jrgen/wiki/Enumeration-Types)
 - User Defined Types
 - Arrays
 - Collections
