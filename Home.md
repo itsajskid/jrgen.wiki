@@ -10,6 +10,6 @@ All of the contents of the <i>JRGEN By Example Guide</i> can be found here in HT
 - [Collections](https://github.com/itsajskid/jrgen/wiki/Collections)
 - [Maps](https://github.com/itsajskid/jrgen/wiki/Maps)
 - [User Defined Data](https://github.com/itsajskid/jrgen/wiki/User-Defined-Data)
-- [Immutable Types](https://github.com/itsajskid/jrgen/wiki/Immutable Types)
-- The ObjectMapper and AbstractTypes
-- Comprehensive Example - Vending Machine
+- [Immutable Types](https://github.com/itsajskid/jrgen/wiki/Immutable-Types)
+- [The ObjectMapper and AbstractTypes](https://github.com/itsajskid/jrgen/wiki/The-ObjectMapper-and-AbstractTypes)
+- [Comprehensive Example - Vending Machine](https://github.com/itsajskid/jrgen/wiki/Comprehensive-Example--Vending Machine)
